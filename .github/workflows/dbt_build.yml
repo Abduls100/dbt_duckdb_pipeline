@@ -15,7 +15,7 @@ permissions:
   contents: write         # lets the workflow update the release
 jobs:
   build:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: project_1
